@@ -2,586 +2,423 @@
 <html lang="id">
 <head>
   <meta charset="utf-8" />
-  <title>ExamCoach — Panduan Kuliah Lengkap</title>
+  <title>ExamCoach — Panduan Kuliah &amp; HSE English</title>
   <style>
-    @page {
-      size: A4;
-      margin: 18mm 16mm 20mm 16mm;
-    }
+    @page { size: A4; margin: 18mm 16mm 20mm 16mm; }
     :root {
-      --ink: #14201a;
-      --muted: #4a5c52;
-      --line: #d5e0d8;
-      --green: #00aa13;
-      --soft: #e8f6ea;
-      --paper: #fbfcfb;
+      --ink: #14201a; --muted: #4a5c52; --line: #d5e0d8;
+      --green: #00aa13; --soft: #e8f6ea; --paper: #fbfcfb;
     }
     * { box-sizing: border-box; }
     html, body {
-      margin: 0;
-      padding: 0;
-      color: var(--ink);
-      background: white;
+      margin: 0; padding: 0; color: var(--ink); background: white;
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 10.5pt;
-      line-height: 1.45;
+      font-size: 10.5pt; line-height: 1.45;
     }
     .page-break { page-break-before: always; }
     h1, h2, h3, h4 {
       font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.25;
-      color: var(--ink);
-      page-break-after: avoid;
+      line-height: 1.25; color: var(--ink); page-break-after: avoid;
     }
-    h1 { font-size: 26pt; margin: 0 0 8pt; }
+    h1 { font-size: 24pt; margin: 0 0 8pt; }
     h2 {
-      font-size: 15pt;
-      margin: 22pt 0 8pt;
-      padding-bottom: 4pt;
+      font-size: 14pt; margin: 20pt 0 8pt; padding-bottom: 4pt;
       border-bottom: 2px solid var(--green);
     }
-    h3 { font-size: 12pt; margin: 14pt 0 6pt; color: #0d3d18; }
-    h4 { font-size: 10.5pt; margin: 10pt 0 4pt; }
+    h3 { font-size: 11.5pt; margin: 12pt 0 6pt; color: #0d3d18; }
     p { margin: 0 0 8pt; }
     ul, ol { margin: 0 0 10pt; padding-left: 18pt; }
     li { margin-bottom: 3pt; }
-    a { color: var(--green); text-decoration: none; }
     .cover {
-      min-height: 240mm;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 28pt 8pt 12pt;
+      min-height: 240mm; display: flex; flex-direction: column;
+      justify-content: space-between; padding: 28pt 8pt 12pt;
     }
     .brand {
-      display: inline-block;
-      background: var(--soft);
-      color: var(--green);
-      font-weight: 700;
-      font-size: 9pt;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 6pt 10pt;
-      border-radius: 999px;
+      display: inline-block; background: var(--soft); color: var(--green);
+      font-weight: 700; font-size: 9pt; letter-spacing: 0.08em;
+      text-transform: uppercase; padding: 6pt 10pt; border-radius: 999px;
       margin-bottom: 18pt;
     }
-    .subtitle {
-      font-size: 13pt;
-      color: var(--muted);
-      max-width: 420pt;
-      margin-bottom: 18pt;
-    }
+    .subtitle { font-size: 12.5pt; color: var(--muted); max-width: 440pt; margin-bottom: 18pt; }
     .meta-box {
-      border: 1px solid var(--line);
-      background: var(--paper);
-      padding: 12pt 14pt;
-      border-radius: 8pt;
-      margin-top: 24pt;
+      border: 1px solid var(--line); background: var(--paper);
+      padding: 12pt 14pt; border-radius: 8pt; margin-top: 20pt;
     }
     .meta-box p { margin: 0 0 4pt; font-size: 9.5pt; }
     .footer-note {
-      font-size: 8.5pt;
-      color: var(--muted);
-      border-top: 1px solid var(--line);
-      padding-top: 8pt;
+      font-size: 8.5pt; color: var(--muted);
+      border-top: 1px solid var(--line); padding-top: 8pt;
     }
     .toc ol { list-style: none; padding: 0; }
     .toc li {
-      display: flex;
-      justify-content: space-between;
-      gap: 8pt;
-      padding: 5pt 0;
-      border-bottom: 1px dotted var(--line);
-      font-size: 10.5pt;
+      display: flex; gap: 8pt; padding: 5pt 0;
+      border-bottom: 1px dotted var(--line); font-size: 10.5pt;
     }
     .toc .num { color: var(--green); font-weight: 700; width: 22pt; }
     .callout {
-      background: var(--soft);
-      border-left: 4px solid var(--green);
-      padding: 10pt 12pt;
-      margin: 10pt 0 14pt;
-      border-radius: 0 6pt 6pt 0;
+      background: var(--soft); border-left: 4px solid var(--green);
+      padding: 10pt 12pt; margin: 10pt 0 14pt; border-radius: 0 6pt 6pt 0;
     }
-    .callout strong { color: #0d3d18; }
     .warn {
-      background: #fff7e8;
-      border-left: 4px solid #d97706;
-      padding: 10pt 12pt;
-      margin: 10pt 0 14pt;
-      border-radius: 0 6pt 6pt 0;
+      background: #fff7e8; border-left: 4px solid #d97706;
+      padding: 10pt 12pt; margin: 10pt 0 14pt; border-radius: 0 6pt 6pt 0;
     }
     table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 8pt 0 14pt;
-      font-size: 9.5pt;
+      width: 100%; border-collapse: collapse; margin: 8pt 0 14pt; font-size: 9.5pt;
     }
     th, td {
-      border: 1px solid var(--line);
-      padding: 6pt 7pt;
-      text-align: left;
-      vertical-align: top;
+      border: 1px solid var(--line); padding: 6pt 7pt;
+      text-align: left; vertical-align: top;
     }
-    th {
-      background: var(--soft);
-      color: #0d3d18;
-      font-weight: 700;
-    }
-    code, .mono {
-      font-family: "SF Mono", Menlo, Consolas, monospace;
-      font-size: 9pt;
+    th { background: var(--soft); color: #0d3d18; font-weight: 700; }
+    .mono, code {
+      font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 9pt;
     }
     .step {
-      border: 1px solid var(--line);
-      border-radius: 8pt;
-      padding: 10pt 12pt;
-      margin: 0 0 10pt;
-      page-break-inside: avoid;
+      border: 1px solid var(--line); border-radius: 8pt;
+      padding: 10pt 12pt; margin: 0 0 10pt; page-break-inside: avoid;
     }
     .step .label {
-      font-size: 8.5pt;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--green);
-      margin-bottom: 4pt;
+      font-size: 8.5pt; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--green); margin-bottom: 4pt;
     }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10pt;
-    }
-    .small { font-size: 9pt; color: var(--muted); }
     .check li { list-style: none; padding-left: 0; }
     .check li::before { content: "☐ "; color: var(--green); font-weight: 700; }
+    .small { font-size: 9pt; color: var(--muted); }
   </style>
 </head>
 <body>
 
-<!-- COVER -->
 <section class="cover">
   <div>
-    <div class="brand">ExamCoach · Student Handbook</div>
-    <h1>Panduan Kuliah<br/>dengan ExamCoach</h1>
+    <div class="brand">ExamCoach · Student Handbook v2.0</div>
+    <h1>Panduan Kuliah &amp; HSE English<br/>dengan ExamCoach</h1>
     <p class="subtitle">
-      Buku panduan komprehensif: cara “kuliah” setiap hari lewat aplikasi —
-      dari materi Cambridge-informed EAP, writing &amp; conversation,
-      sampai track C1 untuk meeting dan laporan di perusahaan multinasional.
+      Buku panduan komprehensif untuk HSE Advisor di oil &amp; gas drilling services
+      (konteks Weatherford): jalur EAP Cambridge-informed + latihan English profesional
+      wellsite — toolbox talk, Stop Work, incident, audit klien, SIMOPS — plus TOEFL production.
     </p>
     <div class="meta-box">
-      <p><strong>Program:</strong> EAP-CW — English for Academic Purposes: Writing &amp; Speaking Path</p>
-      <p><strong>Struktur:</strong> 4 semester × 12 minggu × 6 sesi = 288 kuliah</p>
-      <p><strong>Fokus:</strong> Grammar · Vocabulary (SRS) · Writing · Speaking · Long Meeting Conversation</p>
-      <p><strong>Target outcome:</strong> TOEFL readiness · C1 production · meeting &amp; report English untuk MNC</p>
-      <p><strong>Versi panduan:</strong> 1.0 · Desember 2026</p>
-      <p><strong>App URL lokal:</strong> <span class="mono">http://localhost:3000</span></p>
+      <p><strong>Program:</strong> EAP-HSE — EAP + HSE Oil &amp; Gas Professional English</p>
+      <p><strong>Peran:</strong> HSE Advisor · drilling / well services</p>
+      <p><strong>Struktur kuliah:</strong> 4 semester × 12 minggu × 6 sesi = 288 seminar</p>
+      <p><strong>Modul Practice:</strong> SRS · Speaking · HSE/Meeting Conversation · Writing · Test sim</p>
+      <p><strong>Deploy:</strong> Vercel + PostgreSQL · APK Android (Capacitor)</p>
+      <p><strong>Repo:</strong> github.com/adebasirwfrd-arch/engingeng</p>
+      <p><strong>Versi panduan:</strong> 2.0 · Desember 2026</p>
     </div>
   </div>
   <div class="footer-note">
-    Ini bukan silabus resmi University of Cambridge atau ETS. ExamCoach memakai
-    pedagogi bergaya Cambridge EAP (materi → cek paham → production) + layer
-    workplace C1. Konten original ExamCoach; sumber terbuka tercatat di SOURCES.md.
+    Bukan silabus resmi University of Cambridge, ETS, Weatherford, atau IOGP.
+    Konten latihan English original ExamCoach, dibentuk untuk kerja HSE di lapangan.
   </div>
 </section>
 
-<!-- TOC -->
 <section class="page-break toc">
   <h2>Daftar Isi</h2>
   <ol>
-    <li><span><span class="num">01</span> Filosofi kuliah di ExamCoach</span></li>
-    <li><span><span class="num">02</span> Persiapan &amp; cara menjalankan app</span></li>
-    <li><span><span class="num">03</span> Peta aplikasi (navigasi)</span></li>
-    <li><span><span class="num">04</span> Rutinitas harian (45–75 menit)</span></li>
-    <li><span><span class="num">05</span> Step-by-step: satu sesi Syllabus</span></li>
-    <li><span><span class="num">06</span> Modul Practice secara mendalam</span></li>
-    <li><span><span class="num">07</span> Track C1 perusahaan multinasional</span></li>
-    <li><span><span class="num">08</span> Ritme mingguan &amp; semester</span></li>
-    <li><span><span class="num">09</span> GPA, unlock, dan progress</span></li>
-    <li><span><span class="num">10</span> Cara lulus TOEFL + native-like production</span></li>
-    <li><span><span class="num">11</span> Checklist, troubleshooting, FAQ</span></li>
+    <li><span class="num">01</span> Siapa app ini untuk &amp; filosofi kuliah</li>
+    <li><span class="num">02</span> Setup lokal, Vercel, seed database</li>
+    <li><span class="num">03</span> Peta aplikasi &amp; APK Android</li>
+    <li><span class="num">04</span> Rutinitas harian HSE Advisor</li>
+    <li><span class="num">05</span> Step-by-step sesi Syllabus (Learn→Check→Practice→Finish)</li>
+    <li><span class="num">06</span> Modul Practice (SRS, Speaking, Conversation, Writing, Sim)</li>
+    <li><span class="num">07</span> Track HSE oil &amp; gas (inti pekerjaanmu)</li>
+    <li><span class="num">08</span> Ritme minggu, semester, GPA</li>
+    <li><span class="num">09</span> TOEFL + English meeting dengan klien/superintendent</li>
+    <li><span class="num">10</span> Checklist, troubleshooting, FAQ</li>
   </ol>
 </section>
 
-<!-- 01 -->
 <section class="page-break">
-  <h2>01 · Filosofi kuliah di ExamCoach</h2>
+  <h2>01 · Siapa app ini untuk &amp; filosofi kuliah</h2>
   <p>
-    Di kampus kelas dunia (termasuk EAP bergaya Cambridge), kuliah bahasa Inggris
-    akademik <strong>tidak langsung soal</strong>. Alurnya:
+    ExamCoach disesuaikan untuk kamu sebagai <strong>HSE Advisor</strong> di perusahaan
+    jasa pengeboran/well services multinasional. Meeting, laporan, dan eskalasi
+    berjalan dalam bahasa Inggris. App melatih dua jalur bersamaan:
   </p>
   <ol>
-    <li><strong>Input / materi</strong> — bacaan, dialogue, genre moves, key language</li>
-    <li><strong>Comprehension check</strong> — pastikan paham sebelum produksi</li>
-    <li><strong>Production</strong> — writing dan/atau speaking di bawah tekanan waktu</li>
-    <li><strong>Reflection</strong> — satu improvement note, lalu complete session</li>
+    <li><strong>EAP akademik</strong> — writing &amp; speaking bergaya Cambridge (materi → cek → production)</li>
+    <li><strong>HSE profesional</strong> — vocab lapangan, toolbox, Stop Work, HiPo, audit klien, SIMOPS</li>
   </ol>
   <div class="callout">
-    <strong>Aturan emas ExamCoach:</strong> Jangan loncat ke Practice sebelum
-    menyelesaikan Learn + Check. Produksi tanpa input = latihan buta.
+    <strong>Aturan emas:</strong> Jangan loncat ke Practice sebelum Learn + Check.
+    Di wellsite pun brief dulu, baru eksekusi.
   </div>
-  <h3>Apa yang app ini janjikan (dan tidak)</h3>
   <table>
-    <tr><th>Ya</th><th>Tidak</th></tr>
+    <tr><th>App memberi</th><th>App tidak memberi</th></tr>
     <tr>
-      <td>Path terstruktur 4 semester, materi → latihan → test</td>
-      <td>Gelar resmi Cambridge / sertifikat ETS otomatis</td>
+      <td>288 sesi terstruktur + HSE conversation/writing</td>
+      <td>Sertifikat resmi Weatherford / IOGP / Cambridge</td>
     </tr>
     <tr>
-      <td>Forced speaking + writing setiap hari</td>
-      <td>AI tutor berbayar / penilaian human examiner</td>
+      <td>Forced speaking &amp; writing harian</td>
+      <td>Pengganti coaching HSE teknis dari perusahaan</td>
     </tr>
     <tr>
-      <td>Long meeting conversation untuk kerja MNC</td>
-      <td>Pengganti 100% interaksi manusia native</td>
-    </tr>
-    <tr>
-      <td>SRS vocab harian (TOEFL + business)</td>
-      <td>Hanya hafalan tanpa production</td>
+      <td>APK + web Vercel untuk belajar di HP</td>
+      <td>Offline penuh tanpa server (APK memuat URL production)</td>
     </tr>
   </table>
-  <h3>Tiga targetmu</h3>
-  <ol>
-    <li><strong>Academic path</strong> — lulus alur syllabus + siap TOEFL/DET shape</li>
-    <li><strong>Workplace path</strong> — meeting panjang, email ke bos, laporan</li>
-    <li><strong>Native-like habits</strong> — retrieval under time, hedging, clear structure (bukan aksen sempurna)</li>
-  </ol>
 </section>
 
-<!-- 02 -->
 <section class="page-break">
-  <h2>02 · Persiapan &amp; cara menjalankan app</h2>
-  <h3>Syarat teknis</h3>
-  <ul>
-    <li>Node.js + pnpm</li>
-    <li>Browser terbaik untuk speaking: <strong>Chrome</strong> (desktop atau Android) — Web Speech API</li>
-    <li>Izin mikrofon</li>
-    <li>Lokal saja: tidak perlu akun / kartu kredit</li>
-  </ul>
-  <h3>Step-by-step pertama kali</h3>
+  <h2>02 · Setup lokal, Vercel, seed database</h2>
+  <h3>Lokal (development)</h3>
   <div class="step">
-    <div class="label">Step 1</div>
-    <p>Buka terminal di folder proyek <span class="mono">engingeng</span>.</p>
-  </div>
-  <div class="step">
-    <div class="label">Step 2 — Install</div>
+    <div class="label">Step 1–4</div>
     <p class="mono">pnpm install</p>
-  </div>
-  <div class="step">
-    <div class="label">Step 3 — Database</div>
-    <p class="mono">pnpm db:push</p>
-    <p class="mono">pnpm db:seed</p>
-    <p class="small">Seed mengisi 288 sesi syllabus, ~50 grammar + ~300 vocab SRS, semester records.</p>
-  </div>
-  <div class="step">
-    <div class="label">Step 4 — Jalankan</div>
-    <p class="mono">pnpm dev</p>
-    <p>Buka <span class="mono">http://localhost:3000</span> → Dashboard.</p>
+    <p class="mono"># DATABASE_URL=postgresql://... di .env (lihat .env.example)</p>
+    <p class="mono">pnpm db:push && pnpm db:seed</p>
+    <p class="mono">pnpm dev → http://localhost:3000</p>
   </div>
   <div class="warn">
-    <strong>Jangan</strong> jalankan <span class="mono">pnpm db:seed</span> / reset
-    sembarangan jika kamu sudah punya progress speaking/writing/SRS yang ingin
-    disimpan — seed menghapus dan mengisi ulang data latihan.
+    Production memakai <strong>PostgreSQL</strong>, bukan SQLite. Vercel filesystem tidak
+    menyimpan file DB.
   </div>
+  <h3>Vercel (manual deploy)</h3>
+  <ol>
+    <li>Import repo GitHub <span class="mono">adebasirwfrd-arch/engingeng</span></li>
+    <li>Set Environment Variables:
+      <ul>
+        <li><span class="mono">DATABASE_URL</span> — Postgres (Neon / Prisma Postgres / Supabase), biasanya dengan <span class="mono">sslmode=require</span></li>
+        <li><span class="mono">NEXT_PUBLIC_APP_URL</span> — URL Vercel-mu, contoh <span class="mono">https://engingeng.vercel.app</span></li>
+      </ul>
+    </li>
+    <li>Build command (sudah di <span class="mono">vercel.json</span>):
+      <span class="mono">prisma generate && prisma db push && next build</span>
+    </li>
+    <li>Setelah deploy sukses, <strong>seed sekali</strong> dari laptop:
+      <p class="mono">DATABASE_URL="postgresql://...sslmode=require" pnpm db:seed</p>
+    </li>
+  </ol>
+  <p class="small">Tanpa seed: app hidup tetapi syllabus/SRS kosong.</p>
 </section>
 
-<!-- 03 -->
 <section class="page-break">
-  <h2>03 · Peta aplikasi (navigasi)</h2>
+  <h2>03 · Peta aplikasi &amp; APK Android</h2>
   <table>
     <tr><th>Menu</th><th>Route</th><th>Fungsi</th></tr>
-    <tr><td>Dashboard / Home</td><td><span class="mono">/dashboard</span></td><td>GPA, streak, misi hari ini, pintasan</td></tr>
-    <tr><td>Syllabus</td><td><span class="mono">/syllabus</span></td><td>288 kuliah, lock/unlock, buka sesi</td></tr>
-    <tr><td>Practice</td><td><span class="mono">/practice</span></td><td>Hub: SRS, Speaking, Meeting, Writing, Test sim</td></tr>
-    <tr><td>SRS</td><td><span class="mono">/srs</span></td><td>Hafalan vocab/grammar (active recall)</td></tr>
-    <tr><td>Speaking</td><td><span class="mono">/speaking</span></td><td>Prompt pendek timed (TOEFL/DET shape)</td></tr>
-    <tr><td>Conversation</td><td><span class="mono">/conversation</span></td><td>Meeting panjang 7–8 giliran (C1 MNC)</td></tr>
-    <tr><td>Writing</td><td><span class="mono">/writing</span></td><td>Paragraph/essay + laporan kerja C1</td></tr>
-    <tr><td>Test simulator</td><td><span class="mono">/test-sim</span></td><td>Mini sim speaking + writing + tekanan SRS</td></tr>
-    <tr><td>Settings</td><td><span class="mono">/settings</span></td><td>Preferensi / export data</td></tr>
+    <tr><td>Dashboard</td><td class="mono">/dashboard</td><td>GPA, misi hari ini, pintasan HSE</td></tr>
+    <tr><td>Syllabus</td><td class="mono">/syllabus</td><td>288 kuliah, unlock berurutan</td></tr>
+    <tr><td>Practice</td><td class="mono">/practice</td><td>Hub semua lab</td></tr>
+    <tr><td>SRS</td><td class="mono">/srs</td><td>Vocab TOEFL/bisnis + HSE oil &amp; gas</td></tr>
+    <tr><td>Speaking</td><td class="mono">/speaking</td><td>Prompt pendek timed (+ HSE briefs)</td></tr>
+    <tr><td>Conversation</td><td class="mono">/conversation</td><td>Meeting panjang HSE + MNC</td></tr>
+    <tr><td>Writing</td><td class="mono">/writing</td><td>EAP + laporan/email HSE</td></tr>
+    <tr><td>Test sim</td><td class="mono">/test-sim</td><td>Mini TOEFL/DET pressure</td></tr>
+    <tr><td>Settings</td><td class="mono">/settings</td><td>Export data</td></tr>
   </table>
-  <div class="callout">
-    <strong>Urutan mental yang benar:</strong>
-    Syllabus (kuliah) → Practice production → SRS harian → (opsional) Test sim akhir minggu.
-  </div>
-</section>
-
-<!-- 04 -->
-<section class="page-break">
-  <h2>04 · Rutinitas harian (45–75 menit)</h2>
-  <p>Ini “jadwal kuliah” yang disarankan jika kamu kerja full-time di MNC.</p>
-  <table>
-    <tr><th>Blok</th><th>Durasi</th><th>Apa yang dikerjakan</th><th>Di mana</th></tr>
-    <tr><td>A. Warm-up SRS</td><td>8–12 mnt</td><td>Review kartu due (jangan skip)</td><td>/srs</td></tr>
-    <tr><td>B. Kuliah sesi hari ini</td><td>20–30 mnt</td><td>Learn → Check → Practice task dari sesi</td><td>/syllabus/…</td></tr>
-    <tr><td>C. Production ekstra</td><td>12–20 mnt</td><td>Speaking pendek ATAU Writing C1</td><td>/speaking atau /writing</td></tr>
-    <tr><td>D. Meeting track (3–4×/minggu)</td><td>15–20 mnt</td><td>Satu skenario long conversation</td><td>/conversation</td></tr>
-  </table>
-  <h3>Template Senin–Jumat (kerja)</h3>
+  <h3>APK Android</h3>
+  <p><strong>Lokasi file:</strong></p>
   <ul>
-    <li><strong>Senin–Kamis:</strong> A + B + C (speaking pendek)</li>
-    <li><strong>Jumat:</strong> A + B + Writing C1 (laporan/email bos)</li>
-    <li><strong>Sabtu (Lab):</strong> Sesi lab syllabus + 1 full meeting conversation</li>
-    <li><strong>Minggu:</strong> Istirahat aktif — 10 mnt SRS saja, atau review recording terburuk</li>
+    <li>Lokal: <span class="mono">releases/ExamCoach-debug.apk</span></li>
+    <li>GitHub: folder <span class="mono">releases/</span> di repo</li>
   </ul>
-  <h3>Rule non-negotiable</h3>
   <ol>
-    <li>Setiap hari ada <strong>output suara</strong> ATAU <strong>tulisan</strong> (idealnya keduanya).</li>
-    <li>Setiap sesi production wajib isi <strong>improvement note</strong> satu kalimat konkret.</li>
-    <li>Jangan menumpuk 5 sesi syllabus dalam sehari — kualitas &gt; quantity.</li>
+    <li>Pastikan Vercel sudah live + di-seed</li>
+    <li>Kirim APK ke HP → izinkan install dari unknown sources</li>
+    <li>Izinkan mikrofon untuk Speaking / Conversation</li>
+    <li>Jika URL Vercel berbeda dari default, rebuild:
+      <p class="mono">export CAPACITOR_SERVER_URL="https://YOUR-URL.vercel.app"</p>
+      <p class="mono">export JAVA_HOME="$(brew --prefix openjdk@21)/libexec/openjdk.jdk/Contents/Home"</p>
+      <p class="mono">pnpm apk:build</p>
+    </li>
   </ol>
-</section>
-
-<!-- 05 -->
-<section class="page-break">
-  <h2>05 · Step-by-step: satu sesi Syllabus</h2>
-  <p>
-    Ini inti “kuliah”. Satu sesi = satu pertemuan kelas. Buka
-    <span class="mono">Syllabus</span> → pilih sesi yang unlocked (hijau/bisa dibuka).
-  </p>
-
-  <h3>Alur UI: Learn → Check → Practice → Finish</h3>
-
-  <div class="step">
-    <div class="label">Step 1 — Buka sesi</div>
-    <p>Dari Dashboard “Today’s schedule” atau Syllabus roadmap. Sesi terkunci jika sesi sebelumnya belum complete.</p>
-  </div>
-
-  <div class="step">
-    <div class="label">Step 2 — LEARN (wajib dibaca sungguhan)</div>
-    <p>Di tab <strong>1. Learn</strong>, kerjakan berurutan:</p>
-    <ol>
-      <li>Baca <em>why it matters</em> + learning outcomes</li>
-      <li>Kerjakan <em>pre-task</em> di kepala / catatan singkat</li>
-      <li>Baca <em>input</em> penuh (bacaan / dialogue / lecture transcript, biasanya 350–500+ kata)</li>
-      <li>Pelajari <em>rhetorical moves</em> (struktur wacana)</li>
-      <li>Hafalkan 5–8 <em>key language</em> (perhatikan “weak alternative”)</li>
-      <li>Pikirkan jawaban singkat untuk <em>seminar prompts</em></li>
-      <li>Baca <em>production brief</em> + success criteria (ini rubrikmu)</li>
-      <li>Pelajari <em>annotated model</em> — jangan copy; tiru moves-nya</li>
-      <li>Catat pitfalls yang sering kamu lakukan</li>
-    </ol>
-    <p class="small">Durasi belajar terpandu: ~22–28 menit untuk sesi class.</p>
-  </div>
-
-  <div class="step">
-    <div class="label">Step 3 — CHECK</div>
-    <p>Tab <strong>2. Check</strong>. Jawab di kepala dulu, baru tekan Reveal answer. Jangan reveal massal tanpa berpikir.</p>
-  </div>
-
-  <div class="step">
-    <div class="label">Step 4 — PRACTICE</div>
-    <p>Tab <strong>3. Practice</strong>. Buka link task (Writing / Speaking / SRS sesuai sesi). Ikuti production brief dari Learn.</p>
-  </div>
-
-  <div class="step">
-    <div class="label">Step 5 — FINISH</div>
-    <p>Tab <strong>4. Finish</strong> → Complete session. Ini yang membuka sesi berikutnya dan menyumbang attendance/GPA.</p>
-  </div>
-
   <div class="callout">
-    <strong>Tips Cambridge-style:</strong> Setelah baca model, tutup layar 10 detik,
-    ucapkan outline 3 poin dengan suara. Baru tulis/rekam. Itu forced retrieval.
+    APK = WebView ke situs production. Bukan database lokal di HP.
   </div>
 </section>
 
-<!-- 06 -->
 <section class="page-break">
-  <h2>06 · Modul Practice secara mendalam</h2>
-
-  <h3>6.1 SRS — Vocabulary &amp; Grammar harian</h3>
+  <h2>04 · Rutinitas harian HSE Advisor</h2>
+  <p>Target 45–75 menit di luar shift berat (atau pecah 2× blok).</p>
+  <table>
+    <tr><th>Blok</th><th>Durasi</th><th>Isi</th><th>Route</th></tr>
+    <tr><td>A. SRS</td><td>8–12 mnt</td><td>Kartu due (HSE + akademik)</td><td class="mono">/srs</td></tr>
+    <tr><td>B. Kuliah</td><td>20–30 mnt</td><td>1 sesi Syllabus penuh</td><td class="mono">/syllabus/…</td></tr>
+    <tr><td>C. Production</td><td>12–20 mnt</td><td>Speaking pendek ATAU Writing HSE</td><td class="mono">/speaking atau /writing</td></tr>
+    <tr><td>D. Meeting lab</td><td>15–20 mnt</td><td>1 skenario HSE conversation (3–4×/minggu)</td><td class="mono">/conversation</td></tr>
+  </table>
+  <h3>Contoh minggu kerja lapangan</h3>
+  <ul>
+    <li><strong>Sen–Kam:</strong> A + B + speaking HSE pendek</li>
+    <li><strong>Jum:</strong> A + B + writing (daily HSE / CAP / flash report)</li>
+    <li><strong>Sab:</strong> Lab syllabus + full conversation (toolbox / Stop Work / audit)</li>
+    <li><strong>Min:</strong> SRS ringan + putar ulang recording terburuk</li>
+  </ul>
+  <h3>Non-negotiable</h3>
   <ol>
-    <li>Buka <span class="mono">/srs</span></li>
-    <li>Ketik jawaban (active recall), jangan hanya “feel familiar”</li>
-    <li>Nilai kejujuran: Easy hanya jika kamu bisa pakai di kalimat meeting/essay</li>
-    <li>Target: bersihkan kartu <em>due</em> setiap hari (8–12 menit)</li>
+    <li>Setiap hari ada output suara ATAU tulisan</li>
+    <li>Setiap save wajib improvement note konkret</li>
+    <li>Jangan Complete sesi jika hanya scroll materi</li>
   </ol>
-  <p class="small">Bank ~300 vocab TOEFL/business + grammar production. Ekspansi ECDICT (MIT) opsional di masa depan — lihat SOURCES.md.</p>
+</section>
 
-  <h3>6.2 Speaking lab (pendek)</h3>
-  <ol>
-    <li>Pilih prompt (opinion, process, rebuttal, shadowing, dll.)</li>
-    <li>Start timed attempt → Prep → Speak</li>
-    <li>Biarkan transcript jalan (Chrome + mic)</li>
-    <li>Review fluency / WPM / fillers</li>
-    <li>Tulis 1 improvement note → Save</li>
-  </ol>
-  <div class="warn">
-    Tanpa Chrome/Web Speech, rekaman masih bisa jalan tapi transcript/skor terbatas.
+<section class="page-break">
+  <h2>05 · Step-by-step sesi Syllabus</h2>
+  <p>Ini “kuliah” inti. Flow UI: <strong>Learn → Check → Practice → Finish</strong>.</p>
+  <div class="step">
+    <div class="label">1. Buka sesi</div>
+    <p>Dari Dashboard atau Syllabus. Sesi terkunci sampai sebelumnya complete.</p>
   </div>
+  <div class="step">
+    <div class="label">2. Learn</div>
+    <ol>
+      <li>Outcomes + why it matters + pre-task</li>
+      <li>Baca input penuh (bacaan / dialogue / transcript ~350–500+ kata)</li>
+      <li>Rhetorical moves + key language (perhatikan weak alternative)</li>
+      <li>Seminar prompts + production brief + annotated model</li>
+      <li>Catat pitfalls yang sering kamu lakukan di lapangan/meeting</li>
+    </ol>
+  </div>
+  <div class="step">
+    <div class="label">3. Check</div>
+    <p>Jawab di kepala dulu, baru Reveal. Jangan skip.</p>
+  </div>
+  <div class="step">
+    <div class="label">4. Practice</div>
+    <p>Buka task Writing/Speaking/SRS sesuai sesi; ikuti production brief.</p>
+  </div>
+  <div class="step">
+    <div class="label">5. Finish</div>
+    <p>Complete session → unlock berikutnya + kontribusi GPA.</p>
+  </div>
+</section>
 
-  <h3>6.3 Long Meeting Conversation (wajib untuk kerja MNC)</h3>
+<section class="page-break">
+  <h2>06 · Modul Practice</h2>
+  <h3>6.1 SRS</h3>
+  <p>~380 vocab (akademik/TOEFL/bisnis + HSE: PTW, ALARP, SIMOPS, SWA, HiPo, LOTO, bowtie, dll.) + grammar. Ketik jawaban; Easy hanya jika bisa dipakai di kalimat meeting.</p>
+  <h3>6.2 Speaking (pendek)</h3>
+  <p>Termasuk prompt HSE: toolbox opening, Stop Work explanation, brief client rep, defend SWA culture. Chrome + mic terbaik untuk transcript.</p>
+  <h3>6.3 Conversation (panjang) — prioritaskan label HSE</h3>
   <ol>
-    <li>Buka <span class="mono">/conversation</span></li>
-    <li>Pilih skenario: weekly status, pushback scope, client incident, vendor negotiation, atau transfer seminar→meeting</li>
-    <li>Baca objective + success criteria</li>
-    <li>Setiap turn: dengar/baca partner line → prep → speak 35–55 detik memakai target chunks</li>
-    <li>Selesaikan semua turn → review gabungan → save</li>
+    <li>Toolbox talk before critical lift</li>
+    <li>Stop Work intervention with supervisor</li>
+    <li>HiPo / incident review</li>
+    <li>Client HSE audit closing</li>
+    <li>SIMOPS alignment</li>
+    <li>(Plus) meeting MNC umum: status, pushback, vendor, dll.</li>
   </ol>
-  <p>Ini latihan “kuliah conversation” yang panjang, bukan jawaban 45 detik saja.</p>
-
-  <h3>6.4 Writing lab</h3>
-  <ol>
-    <li>Pilih prompt akademik ATAU prompt C1 kerja (status report, escalate ke bos, meeting notes, client note, proposal, pushback)</li>
-    <li>Patuhi min/max words + timer</li>
-    <li>Submit → baca skor offline (task / coherence / lexis / grammar) + flagged issues</li>
-    <li>Rewrite sekali jika skor task atau coherence lemah</li>
-  </ol>
-
+  <p>Setiap skenario 7–8 giliran; speak setiap turn; save di akhir.</p>
+  <h3>6.4 Writing</h3>
+  <p>Prompt HSE: flash report near miss, Stop Work email, CAP audit, toolbox script, observation, daily HSE report — plus essay/paragraph EAP.</p>
   <h3>6.5 Test simulator</h3>
-  <p>Pakai 1× per minggu (Minggu malam atau Sabtu). Kombinasikan speaking + writing di bawah tekanan; lihat weakest skill → drill Senin.</p>
+  <p>1× per minggu untuk tekanan TOEFL/DET shape.</p>
 </section>
 
-<!-- 07 -->
 <section class="page-break">
-  <h2>07 · Track C1 perusahaan multinasional</h2>
-  <p>
-    Karena meeting dan laporanmu berbahasa Inggris, tambahkan layer ini di atas
-    syllabus — <strong>jangan mengganti</strong> kuliah akademik, tapi melengkapi.
-  </p>
-  <h3>Mapping kerja nyata → modul app</h3>
+  <h2>07 · Track HSE oil &amp; gas (inti pekerjaanmu)</h2>
   <table>
     <tr><th>Situasi kerja</th><th>Latihan di app</th></tr>
-    <tr><td>Weekly update ke bos</td><td>Conversation: Weekly status + Writing: C1 status report</td></tr>
-    <tr><td>Diminta scope mustahil</td><td>Conversation: Push back on scope + Writing: written pushback</td></tr>
-    <tr><td>Incident / downtime</td><td>Conversation: Client incident + Writing: client incident note</td></tr>
-    <tr><td>Vendor telat</td><td>Conversation: Vendor negotiation</td></tr>
-    <tr><td>Email naik ke atasan</td><td>Writing: escalate blocker email</td></tr>
-    <tr><td>Notulen keputusan</td><td>Writing: meeting notes decisions &amp; owners</td></tr>
+    <tr><td>Pre-job / critical lift</td><td>Conversation: Toolbox · Writing: toolbox outline · Speaking: toolbox opening</td></tr>
+    <tr><td>Stop Work Authority</td><td>Conversation: Stop Work · Writing: SWA email · Speaking: Stop Work explanation</td></tr>
+    <tr><td>Near miss / HiPo</td><td>Conversation: Incident review · Writing: flash report · Speaking: brief client</td></tr>
+    <tr><td>Client audit</td><td>Conversation: Audit closing · Writing: CAP</td></tr>
+    <tr><td>SIMOPS</td><td>Conversation: SIMOPS alignment</td></tr>
+    <tr><td>Daily close-out</td><td>Writing: daily HSE report</td></tr>
+    <tr><td>Observasi berkualitas</td><td>Writing: quality observation</td></tr>
   </table>
-  <h3>Frasa yang harus otomatis di mulutmu</h3>
+  <h3>Frasa yang harus otomatis</h3>
   <ul>
-    <li>“The main outcome this week is…”</li>
-    <li>“The current blocker is… / If it continues, we may slip by…”</li>
-    <li>“I partly agree… However…”</li>
-    <li>“Can we decide now between A and B?”</li>
-    <li>“To summarize: decisions, owners, next check-in…”</li>
+    <li>“I stopped the job because…” / “We are safe to resume when…”</li>
+    <li>“The critical hazard today is… Exclusion zone is…”</li>
+    <li>“Stopping was the correct decision. There is no blame for intervening.”</li>
+    <li>“Immediate actions… Underlying factors… Corrective action owned by…”</li>
+    <li>“Finding acknowledged. Action plan within 48 hours…”</li>
   </ul>
   <div class="callout">
-    <strong>Definisi “lulus” track MNC:</strong> Tanpa script, kamu bisa pimpin
-    status 8 giliran, menulis laporan 180–240 kata dalam 20 menit, dan pushback
-    tanpa terdengar kasar atau tidak yakin.
+    <strong>“Lulus” track HSE English:</strong> tanpa script, kamu bisa pimpin toolbox,
+    jelaskan Stop Work ke supervisor/klien, dan tulis flash report 160–220 kata
+    dalam ~18 menit dengan tone tenang dan faktual.
   </div>
 </section>
 
-<!-- 08 -->
 <section class="page-break">
-  <h2>08 · Ritme mingguan &amp; semester</h2>
-  <h3>Struktur program</h3>
+  <h2>08 · Ritme minggu, semester, GPA</h2>
   <table>
-    <tr><th>Semester</th><th>Judul</th><th>CEFR</th><th>Fokus</th></tr>
+    <tr><th>Smt</th><th>Judul</th><th>CEFR</th><th>Fokus</th></tr>
     <tr><td>1</td><td>Foundation</td><td>B1→B2</td><td>Grammar production, vocab, short turns, paragraph</td></tr>
-    <tr><td>2</td><td>Production</td><td>B2</td><td>Seminar speaking, paraphrase, report paragraph, fluency</td></tr>
-    <tr><td>3</td><td>Academic</td><td>B2→C1</td><td>Essay argument, lecture notes, presentation, debate speaking</td></tr>
-    <tr><td>4</td><td>Mastery</td><td>C1</td><td>Research writing, integrated sim, debate, capstone</td></tr>
+    <tr><td>2</td><td>Production</td><td>B2</td><td>Seminar speaking, paraphrase, reports, fluency</td></tr>
+    <tr><td>3</td><td>Academic</td><td>B2→C1</td><td>Essay, lecture notes, presentation, debate</td></tr>
+    <tr><td>4</td><td>Mastery</td><td>C1</td><td>Research writing, integrated sim, capstone</td></tr>
   </table>
-  <p>Setiap minggu: Senin–Jumat class + Sabtu lab. Minggu = rest/light SRS.</p>
-  <h3>Kalender contoh minggu kerja</h3>
-  <table>
-    <tr><th>Hari</th><th>Syllabus</th><th>Extra</th></tr>
-    <tr><td>Sen</td><td>1 sesi</td><td>SRS + speaking pendek</td></tr>
-    <tr><td>Sel</td><td>1 sesi</td><td>SRS + speaking pendek</td></tr>
-    <tr><td>Rab</td><td>1 sesi</td><td>SRS + meeting conversation (setengah/full)</td></tr>
-    <tr><td>Kam</td><td>1 sesi</td><td>SRS + speaking</td></tr>
-    <tr><td>Jum</td><td>1 sesi</td><td>Writing C1 kerja</td></tr>
-    <tr><td>Sab</td><td>Lab sesi</td><td>Full meeting scenario + test-sim bulanan</td></tr>
-    <tr><td>Min</td><td>—</td><td>SRS ringan / review recording terburuk</td></tr>
-  </table>
-</section>
-
-<!-- 09 -->
-<section class="page-break">
-  <h2>09 · GPA, unlock, dan progress</h2>
   <ul>
-    <li>Sesi terbuka berurutan: selesai dulu, baru next unlock.</li>
-    <li>Semester berikutnya unlock jika GPA semester sebelumnya ≥ <strong>2.0 / 4.0</strong>.</li>
-    <li>Komponen nilai (secara desain program): Attendance (selesai sesi), Assignments (writing/speaking), Quizzes (SRS), Exam (mock).</li>
+    <li>Unlock sesi berurutan; semester berikutnya jika GPA ≥ 2.0/4.0</li>
+    <li>Komponen: attendance (selesai sesi), assignments, quizzes (SRS), exam (mock)</li>
   </ul>
-  <h3>Cara “main adil” terhadap dirimu</h3>
-  <ol>
-    <li>Jangan Complete session jika kamu hanya scroll materi 30 detik.</li>
-    <li>Simpan speaking/writing sungguhan sebelum Finish.</li>
-    <li>Kalau fluency score drop, ulangi prompt yang sama besok — bandingkan transcript.</li>
-  </ol>
-  <div class="warn">
-    Progress ada di SQLite lokal. Backup lewat Settings export bila tersedia.
-    Reset DB = mulai dari nol.
-  </div>
 </section>
 
-<!-- 10 -->
 <section class="page-break">
-  <h2>10 · Cara lulus TOEFL + native-like production</h2>
-  <h3>Definisi operasional (bukan mitos “native”)</h3>
+  <h2>09 · TOEFL + English dengan klien / superintendent</h2>
   <p>
-    Target realistis high-performer MNC: <strong>C1 operational</strong> —
-    jelas, terstruktur, bisa hedge, bisa disagree, bisa tulis laporan tanpa
-    Google Translate. Aksen boleh ada; kerancuan struktur dan fillers berlebih tidak.
+    Target operasional: <strong>C1 di tempat kerja HSE</strong> — jelas, terstruktur,
+    bisa hedge, bisa challenge dengan sopan. Aksen boleh; kerancuan dan filler berlebih tidak.
   </p>
-  <h3>Roadmap 12 minggu intensif (jika TOEFL dekat)</h3>
+  <h3>12 minggu jika TOEFL dekat</h3>
   <table>
     <tr><th>Minggu</th><th>Fokus</th></tr>
-    <tr><td>1–2</td><td>Syllabus S1/S2 catch-up + SRS due bersih tiap hari</td></tr>
-    <tr><td>3–4</td><td>Speaking templates (opinion / process / summary) timed</td></tr>
-    <tr><td>5–6</td><td>Writing: paragraph unity + hedging + paraphrase</td></tr>
-    <tr><td>7–8</td><td>Integrated: notes → speak → write; test-sim 2×/minggu</td></tr>
-    <tr><td>9–10</td><td>Meeting conversation full + C1 emails/reports</td></tr>
-    <tr><td>11</td><td>Weakest-skill surgery (dari skor test-sim)</td></tr>
-    <tr><td>12</td><td>Full mock days + sleep + light SRS only</td></tr>
+    <tr><td>1–2</td><td>Syllabus + SRS due bersih tiap hari</td></tr>
+    <tr><td>3–4</td><td>Speaking templates + HSE short briefs</td></tr>
+    <tr><td>5–6</td><td>Writing: paragraph + hedging + flash report</td></tr>
+    <tr><td>7–8</td><td>Integrated + test-sim 2×/minggu</td></tr>
+    <tr><td>9–10</td><td>Full HSE conversations + CAP/audit English</td></tr>
+    <tr><td>11</td><td>Weakest-skill surgery</td></tr>
+    <tr><td>12</td><td>Mock + sleep + SRS ringan</td></tr>
   </table>
-  <h3>Di luar app (wajib untuk “native-like”)</h3>
+  <h3>Di luar app</h3>
   <ul>
-    <li>Dengar 20–30 menit English kerja/podcast tiap hari (input)</li>
-    <li>Rekaman meetingmu sendiri (jika diizinkan) → bandingkan dengan model app</li>
-    <li>Tulis 1 status real kerja dalam English lalu bandingkan dengan writing lab</li>
+    <li>Dengar English HSE/industri 20–30 menit/hari bila memungkinkan</li>
+    <li>Setelah meeting sungguhan: catat 3 frasa yang kamu ingin bilang lebih baik</li>
+    <li>Tulis 1 daily HSE note real dalam English, bandingkan dengan lab</li>
   </ul>
 </section>
 
-<!-- 11 -->
 <section class="page-break">
-  <h2>11 · Checklist, troubleshooting, FAQ</h2>
-  <h3>Checklist sesi “lulus hari ini”</h3>
+  <h2>10 · Checklist, troubleshooting, FAQ</h2>
+  <h3>Checklist “hari ini lulus”</h3>
   <ul class="check">
-    <li>SRS due dikosongkan atau &lt; 10 tersisa</li>
-    <li>1 sesi syllabus: Learn dibaca, Check dijawab, Practice disimpan</li>
-    <li>1 production (speaking ATAU writing) dengan improvement note</li>
-    <li>(Opsional) 1 turn set meeting conversation</li>
-    <li>Session marked Complete</li>
+    <li>SRS due dikosongkan atau sisa &lt; 10</li>
+    <li>1 sesi syllabus: Learn dibaca, Check, Practice disimpan, Finish</li>
+    <li>1 production (speaking/writing/HSE conversation) + improvement note</li>
+    <li>(Opsional) 1 skenario HSE conversation</li>
   </ul>
-
   <h3>Troubleshooting</h3>
   <table>
     <tr><th>Masalah</th><th>Perbaikan</th></tr>
-    <tr><td>Sesi 500 / error aneh</td><td>Stop server, hapus <span class="mono">.next</span>, <span class="mono">pnpm dev</span> lagi</td></tr>
-    <tr><td>Transcript kosong</td><td>Pakai Chrome, izinkan mic, bicara jelas 1–2 detik setelah Start</td></tr>
-    <tr><td>Sesi terkunci</td><td>Complete sesi sebelumnya di tab Finish</td></tr>
-    <tr><td>Materi terasa mudah</td><td>Kerjakan seminar prompts + production brief penuh; tambah /conversation C1</td></tr>
-    <tr><td>Progress hilang</td><td>Jangan reseed; pakai export Settings</td></tr>
+    <tr><td>Vercel build gagal lint/import</td><td>Pastikan di <span class="mono">main</span> terbaru; cek log commit</td></tr>
+    <tr><td>Tabel DB tidak ada</td><td>Build sudah <span class="mono">prisma db push</span>; pastikan <span class="mono">DATABASE_URL</span> benar</td></tr>
+    <tr><td>App kosong setelah deploy</td><td><span class="mono">pnpm db:seed</span> dengan DATABASE_URL production</td></tr>
+    <tr><td>APK putih / error jaringan</td><td>Vercel harus live; cocokkan <span class="mono">CAPACITOR_SERVER_URL</span></td></tr>
+    <tr><td>Transcript kosong</td><td>Chrome + izin mic</td></tr>
+    <tr><td>Sesi terkunci</td><td>Complete sesi sebelumnya di Finish</td></tr>
   </table>
-
-  <h3>FAQ singkat</h3>
+  <h3>FAQ</h3>
   <p><strong>Q: Harus berurutan dari Semester 1?</strong><br/>
-  Ya untuk unlock logic. Jika levelmu sudah tinggi, tetap jalankan cepat dengan standar C1 di Practice (meeting + laporan), jangan skip Learn.</p>
-  <p><strong>Q: UI campur Indonesia?</strong><br/>
-  Kebijakan app: UI &amp; materi English; Indonesia hanya di backside vocab.</p>
-  <p><strong>Q: Berapa lama sampai “siap meeting bos”?</strong><br/>
-  Dengan disiplin 5–6 hari/minggu + meeting lab: biasanya 6–10 minggu terlihat di kerja nyata. TOEFL score tergantung baseline.</p>
+  Ya untuk unlock. Level tinggi: tetap Learn singkat dengan standar C1, tambah HSE conversation setiap hari.</p>
+  <p><strong>Q: Apakah ini training resmi Weatherford?</strong><br/>
+  Tidak. Latihan English personal berbentuk konteks HSE Advisor drilling services.</p>
+  <p><strong>Q: UI bahasa apa?</strong><br/>
+  English. Indonesia hanya di backside kartu vocab.</p>
 
   <h2>Lampiran · Perintah cepat</h2>
   <p class="mono">
     pnpm install<br/>
     pnpm db:push && pnpm db:seed<br/>
     pnpm dev<br/>
-    # buka http://localhost:3000
+    # production seed:<br/>
+    DATABASE_URL="postgresql://...sslmode=require" pnpm db:seed<br/>
+    # APK:<br/>
+    CAPACITOR_SERVER_URL="https://YOUR.vercel.app" pnpm apk:build
   </p>
-
-  <div class="meta-box" style="margin-top:18pt">
-    <p><strong>Satu kalimat penutup:</strong> Kuliah di ExamCoach = buka sesi,
-    pelajari input seperti di seminar, buktikan dengan suara dan tulisan,
-    lalu complete — ulang sampai meeting besok terasa lebih mudah daripada
-    latihan hari ini.</p>
+  <div class="meta-box" style="margin-top:16pt">
+    <p><strong>Satu kalimat penutup:</strong> Kuliah di ExamCoach = pelajari input seperti seminar,
+    buktikan dengan suara dan tulisan bergaya HSE profesional, lalu complete —
+    sampai toolbox talk dan Stop Work di lokasi terasa lebih mudah daripada latihan di HP.</p>
   </div>
-  <p class="footer-note" style="margin-top:16pt">
-    ExamCoach Student Handbook v1.0 · File sumber: docs/examcoach-kuliah-guide.html · PDF: docs/ExamCoach-Panduan-Kuliah.pdf
+  <p class="footer-note" style="margin-top:14pt">
+    ExamCoach Handbook v2.0 · docs/examcoach-kuliah-guide.html · docs/ExamCoach-Panduan-Kuliah.pdf
   </p>
 </section>
 
