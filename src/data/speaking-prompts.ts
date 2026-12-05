@@ -114,6 +114,46 @@ export const SPEAKING_PROMPTS: SpeakingPrompt[] = [
     mode: "opinion",
     sourceNote: "Debate / critical speaking (C1 track)",
   },
+  {
+    id: "spk-hse-toolbox",
+    title: "HSE: 60s toolbox opening",
+    prompt:
+      "Open a toolbox talk for pressure testing on location. In about 60 seconds: state the task, the critical hazard, the exclusion zone, and one Stop Work trigger.",
+    prepSec: 20,
+    speakSec: 60,
+    mode: "independent",
+    sourceNote: "HSE Advisor · oil & gas drilling services",
+  },
+  {
+    id: "spk-hse-stopwork",
+    title: "HSE: Stop Work explanation",
+    prompt:
+      "Explain to a supervisor why you stopped the job: workers entering a pressure-test exclusion zone. Be firm, factual, and offer the safe-to-resume condition.",
+    prepSec: 15,
+    speakSec: 50,
+    mode: "opinion",
+    sourceNote: "HSE Advisor · Stop Work Authority",
+  },
+  {
+    id: "spk-hse-client",
+    title: "HSE: brief the client rep",
+    prompt:
+      "Brief the client representative in 45–60 seconds after a HiPo near miss (dropped object, no injury). Cover what happened, immediate actions, and next investigation step.",
+    prepSec: 20,
+    speakSec: 55,
+    mode: "independent",
+    sourceNote: "HSE Advisor · client interface English",
+  },
+  {
+    id: "spk-hse-swa-culture",
+    title: "HSE: defend Stop Work culture",
+    prompt:
+      "A supervisor says: \"Too many stops are slowing the well.\" Respond with one concession and a stronger safety argument tied to life-saving rules and HiPo prevention.",
+    prepSec: 15,
+    speakSec: 45,
+    mode: "opinion",
+    sourceNote: "HSE Advisor · professional pushback",
+  },
 ];
 
 export function getSpeakingPrompt(id?: string | null) {

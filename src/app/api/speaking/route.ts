@@ -35,9 +35,10 @@ export async function POST(req: Request) {
     );
   }
 
-  const meeting = promptId?.startsWith("mtg-")
-    ? getMeetingConversation(promptId)
-    : null;
+  const meeting =
+    promptId?.startsWith("mtg-") || promptId?.startsWith("hse-")
+      ? getMeetingConversation(promptId)
+      : null;
   const prompt = getSpeakingPrompt(meeting ? null : promptId);
   const promptText = meeting
     ? `Long meeting: ${meeting.title} — ${meeting.objective}`

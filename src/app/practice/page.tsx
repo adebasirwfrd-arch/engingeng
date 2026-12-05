@@ -16,30 +16,32 @@ export default async function PracticePage() {
       href: "/srs",
       code: "SRS",
       title: "Spaced repetition",
-      blurb: "Type answers for vocab and grammar. Active recall with Ebbinghaus intervals.",
+      blurb:
+        "TOEFL/business + HSE oil & gas vocab (PTW, ALARP, SIMOPS, SWA) and grammar.",
       meta: `${due} cards due now`,
     },
     {
       href: "/speaking",
       code: "SPK",
       title: "Forced speaking",
-      blurb: "Timed prompts, mic recording, live transcript, fluency score.",
+      blurb:
+        "Timed HSE briefs: toolbox opening, Stop Work, client flash update.",
       meta: `${speakingCount} sessions saved`,
     },
     {
       href: "/conversation",
-      code: "MTG",
-      title: "Long meeting conversation",
+      code: "HSE",
+      title: "HSE / meeting conversation",
       blurb:
-        "8–turn multinational meetings: status, pushback, incidents, negotiation.",
-      meta: "C1 workplace track · new layer",
+        "Toolbox, Stop Work, HiPo review, client audit close-out, SIMOPS — then general MNC.",
+      meta: "HSE Advisor · drilling services",
     },
     {
       href: "/writing",
       code: "WRT",
       title: "Forced writing",
       blurb:
-        "Academic + C1 work reports, boss emails, meeting notes, client incident notes.",
+        "Incident flash reports, CAP, toolbox scripts, daily HSE notes + academic EAP.",
       meta: `${writingCount} drafts saved`,
     },
     {

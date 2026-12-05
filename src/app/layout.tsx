@@ -20,7 +20,7 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "ExamCoach",
   description:
-    "Cambridge-informed EAP path with Gojek-inspired UX. Forced daily speaking and writing.",
+    "EAP + HSE oil & gas English for drilling-services HSE Advisors. Writing, speaking, meetings, SRS.",
   applicationName: "ExamCoach",
   manifest: "/manifest.webmanifest",
   appleWebApp: {

@@ -1,26 +1,7 @@
-export type MeetingTurn = {
-  id: string;
-  speaker: "Boss" | "Colleague" | "Client" | "You-cue";
-  line: string;
-  /** What you should accomplish in your spoken response */
-  yourGoal: string;
-  prepSec: number;
-  speakSec: number;
-  targetChunks: string[];
-};
+import { HSE_MEETING_CONVERSATIONS } from "./hse-meeting-conversations";
+import type { MeetingConversation, MeetingTurn } from "./meeting-types";
 
-export type MeetingConversation = {
-  id: string;
-  title: string;
-  level: "B2" | "C1";
-  setting: string;
-  yourRole: string;
-  objective: string;
-  successCriteria: string[];
-  estimatedMinutes: number;
-  sourceNote: string;
-  turns: MeetingTurn[];
-};
+export type { MeetingConversation, MeetingTurn } from "./meeting-types";
 
 /**
  * Long multi-turn corporate conversations for multinational meeting fluency.
@@ -630,12 +611,18 @@ export const MEETING_CONVERSATIONS: MeetingConversation[] = [
   },
 ];
 
+/** Corporate MNC + HSE oil & gas drilling-services conversations. */
+export const ALL_MEETING_CONVERSATIONS: MeetingConversation[] = [
+  ...HSE_MEETING_CONVERSATIONS,
+  ...MEETING_CONVERSATIONS,
+];
+
 export function getMeetingConversation(id?: string | null) {
   if (id) {
-    const found = MEETING_CONVERSATIONS.find((c) => c.id === id);
+    const found = ALL_MEETING_CONVERSATIONS.find((c) => c.id === id);
     if (found) return found;
   }
   const day =
-    Math.floor(Date.now() / 86_400_000) % MEETING_CONVERSATIONS.length;
-  return MEETING_CONVERSATIONS[day];
+    Math.floor(Date.now() / 86_400_000) % ALL_MEETING_CONVERSATIONS.length;
+  return ALL_MEETING_CONVERSATIONS[day];
 }

@@ -14,10 +14,10 @@ export type SemesterDef = {
 };
 
 export const PROGRAM = {
-  code: "EAP-CW",
-  name: "English for Academic Purposes: Cambridge-Informed Writing & Speaking Path",
+  code: "EAP-HSE",
+  name: "EAP + HSE Oil & Gas Professional English (Drilling Services)",
   description:
-    "Four-semester EAP path from CEFR B1 to C1, weighted toward academic writing and spoken production. Informed by public Cambridge Academic English / ADTIS skill maps. Original ExamCoach content.",
+    "Four-semester Cambridge-informed EAP path (writing & speaking) plus an HSE Advisor track for oil & gas drilling services: toolbox talks, Stop Work, incident English, client audits, SIMOPS. Original ExamCoach content — not official operator/OEM training.",
 } as const;
 
 export const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"] as const;

@@ -2,6 +2,10 @@
 
 Original ExamCoach curriculum and UI unless noted.
 
+**Learner context:** personalised for an HSE Advisor in oil & gas drilling services
+(Weatherford workplace context). Content is ExamCoach original practice English —
+not official Weatherford, IOGP, or operator training material.
+
 ## Freely embeddable / planned
 
 | Resource | License | Use in app |

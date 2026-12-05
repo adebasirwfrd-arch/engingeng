@@ -194,6 +194,73 @@ export const WRITING_PROMPTS: WritingPrompt[] = [
     genre: "email",
     sourceNote: "Professional disagreement in writing · ExamCoach C1",
   },
+  // —— HSE Advisor · oil & gas drilling services ——
+  {
+    id: "wrt-hse-incident",
+    title: "HSE: HiPo near-miss flash report",
+    prompt:
+      "Write a flash report for a HiPo near miss on a wellsite. Scenario: during a trip, a hand tool fell from the derrick monkey board area into a clear exclusion zone; no injury; potential for serious injury. Include: what / when / where, immediate actions, potential, and notification status. Objective tone. 160-220 words.",
+    minWords: 160,
+    maxWords: 220,
+    minutes: 18,
+    genre: "report",
+    sourceNote: "HSE Advisor · drilling services flash report",
+  },
+  {
+    id: "wrt-hse-stopwork-email",
+    title: "HSE: email after Stop Work intervention",
+    prompt:
+      "Email the superintendent and client representative summarizing a Stop Work: incomplete energy isolation before breaking containment. State facts, life-saving rule relevance, actions before safe-to-resume, and that SWA was supported. Calm, non-blaming. 140-190 words.",
+    minWords: 140,
+    maxWords: 190,
+    minutes: 15,
+    genre: "email",
+    sourceNote: "HSE Advisor · Stop Work documentation",
+  },
+  {
+    id: "wrt-hse-audit-cap",
+    title: "HSE: corrective action plan (client audit)",
+    prompt:
+      "Write a short CAP for two client findings: (1) incomplete hot-work gas-test records; (2) SSE without visible mentor on the floor. For each: correction, corrective action, owner, due date, evidence. 180-240 words.",
+    minWords: 180,
+    maxWords: 240,
+    minutes: 20,
+    genre: "report",
+    sourceNote: "HSE Advisor · audit closure English",
+  },
+  {
+    id: "wrt-hse-toolbox",
+    title: "HSE: toolbox talk outline (critical lift)",
+    prompt:
+      "Write a toolbox talk script/outline for a critical lift over live process equipment. Include: task, biggest hazard, roles (banksman), exclusion zone, Stop Work triggers, and safe-to-start condition. Suitable to read aloud in 3–4 minutes. 150-200 words.",
+    minWords: 150,
+    maxWords: 200,
+    minutes: 15,
+    genre: "paragraph",
+    sourceNote: "HSE Advisor · toolbox talk English",
+  },
+  {
+    id: "wrt-hse-observation",
+    title: "HSE: quality safety observation",
+    prompt:
+      "Write one quality observation (unsafe condition + safe behaviour recognition). Site: pipe deck. Include what you saw, risk if ignored, conversation with the person, and agreed action with owner. Avoid vague 'be careful'. 120-160 words.",
+    minWords: 120,
+    maxWords: 160,
+    minutes: 12,
+    genre: "paragraph",
+    sourceNote: "HSE Advisor · observation quality",
+  },
+  {
+    id: "wrt-hse-daily",
+    title: "HSE: daily HSE report to leadership",
+    prompt:
+      "Write a daily HSE summary for a drilling-services location: 1 Stop Work (positive), 2 PTW audits (1 gap closed), 1 SIMOPS alignment, leading indicators focus. End with tomorrow's priority. 150-200 words.",
+    minWords: 150,
+    maxWords: 200,
+    minutes: 15,
+    genre: "report",
+    sourceNote: "HSE Advisor · daily reporting",
+  },
 ];
 
 export function getWritingPrompt(id?: string | null) {

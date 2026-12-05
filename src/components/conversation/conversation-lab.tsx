@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import {
-  MEETING_CONVERSATIONS,
+  ALL_MEETING_CONVERSATIONS,
   type MeetingConversation,
   type MeetingTurn,
 } from "@/data/meeting-conversations";
@@ -54,8 +54,8 @@ export function ConversationLab({
   initialId?: string;
 }) {
   const initial =
-    MEETING_CONVERSATIONS.find((c) => c.id === initialId) ??
-    MEETING_CONVERSATIONS[0];
+    ALL_MEETING_CONVERSATIONS.find((c) => c.id === initialId) ??
+    ALL_MEETING_CONVERSATIONS[0];
   const [scenario, setScenario] = useState<MeetingConversation>(initial);
   const [turnIndex, setTurnIndex] = useState(0);
   const [phase, setPhase] = useState<Phase>("brief");
@@ -101,7 +101,7 @@ export function ConversationLab({
   }, [phase, secondsLeft]);
 
   function selectScenario(id: string) {
-    const next = MEETING_CONVERSATIONS.find((c) => c.id === id);
+    const next = ALL_MEETING_CONVERSATIONS.find((c) => c.id === id);
     if (!next) return;
     recognitionRef.current?.stop();
     mediaRecorderRef.current?.stop();
@@ -288,9 +288,9 @@ export function ConversationLab({
             Meeting conversation lab
           </h1>
           <p className="max-w-xl text-sm text-muted-foreground">
-            Multi-turn multinational meetings: status, pushback, incidents,
-            negotiation. Speak every turn. Existing short speaking lab stays
-            untouched.
+            HSE oil &amp; gas first (toolbox, Stop Work, incident review, client
+            audit, SIMOPS), plus general multinational meetings. Speak every
+            turn.
           </p>
         </header>
       </Reveal>
@@ -302,9 +302,9 @@ export function ConversationLab({
           disabled={phase === "prep" || phase === "speak"}
           onChange={(e) => selectScenario(e.target.value)}
         >
-          {MEETING_CONVERSATIONS.map((c) => (
+          {ALL_MEETING_CONVERSATIONS.map((c) => (
             <option key={c.id} value={c.id}>
-              {c.level} · {c.title}
+              {c.id.startsWith("hse-") ? "HSE" : "MNC"} · {c.level} · {c.title}
             </option>
           ))}
         </select>

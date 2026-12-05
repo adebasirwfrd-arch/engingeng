@@ -4,6 +4,7 @@ import { join } from "path";
 import { GRAMMAR_CARDS } from "../src/data/grammar-cards";
 import { VOCAB_CARDS } from "../src/data/vocab-cards";
 import { TOEFL_DAILY_VOCAB } from "../src/data/toefl-daily-vocab";
+import { HSE_OILGAS_VOCAB } from "../src/data/hse-oilgas-vocab";
 import { PATH_90_DAYS } from "../src/data/path-90day";
 import { SEMESTERS } from "../src/data/syllabus/catalog";
 import { generateAllSessions, syllabusMeta } from "../src/data/syllabus/generate";
@@ -38,7 +39,11 @@ async function main() {
   }));
 
   const seen = new Set<string>();
-  const mergedVocab = [...VOCAB_CARDS, ...TOEFL_DAILY_VOCAB].filter((c) => {
+  const mergedVocab = [
+    ...VOCAB_CARDS,
+    ...TOEFL_DAILY_VOCAB,
+    ...HSE_OILGAS_VOCAB,
+  ].filter((c) => {
     const key = c.front.toLowerCase();
     if (seen.has(key)) return false;
     seen.add(key);

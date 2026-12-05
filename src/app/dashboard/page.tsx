@@ -60,7 +60,7 @@ export default async function DashboardPage() {
     },
     {
       id: "meeting",
-      label: "Long meeting conversation (MNC track)",
+      label: "HSE meeting conversation (toolbox / Stop Work / audit)",
       href: "/conversation",
       estimatedMinutes: 16,
       done: false,
@@ -68,7 +68,7 @@ export default async function DashboardPage() {
     },
     {
       id: "write",
-      label: "Forced writing: academic or C1 work report",
+      label: "HSE writing: incident, CAP, daily report, or academic",
       href: "/writing",
       estimatedMinutes: 15,
       done: false,
@@ -86,11 +86,12 @@ export default async function DashboardPage() {
             {data.dateLabel}
           </p>
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-            Halo, siap belajar?
+            Ready for HSE English?
           </h1>
           <p className="max-w-xl text-sm text-muted-foreground">
-            Semester {activeSem?.number}: {activeSem?.title} · CEFR{" "}
-            {activeSem?.cefr}. Selesaikan rute hari ini: speak + write.
+            HSE Advisor track · oil &amp; gas drilling services. Semester{" "}
+            {activeSem?.number}: {activeSem?.title} · CEFR {activeSem?.cefr}.
+            Today: SRS + speak/write for the wellsite.
           </p>
         </header>
       </Reveal>
