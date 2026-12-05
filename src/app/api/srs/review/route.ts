@@ -1,13 +1,13 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import {
-export const dynamic = "force-dynamic";
-export const runtime = "nodejs";
-
   answersMatch,
   nextSchedule,
   type SrsRating,
 } from "@/lib/srs/schedule";
+
+export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
 
 export async function POST(req: Request) {
   const body = await req.json();
