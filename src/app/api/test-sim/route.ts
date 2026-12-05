@@ -5,6 +5,9 @@ import { analyzeFluency } from "@/lib/speaking/analyze";
 import { getWritingPrompt } from "@/data/writing-prompts";
 import { getSpeakingPrompt } from "@/data/speaking-prompts";
 
+export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
+
 export async function POST(req: Request) {
   const body = await req.json();
   const mode = body.mode === "DET" ? "DET" : "TOEFL";

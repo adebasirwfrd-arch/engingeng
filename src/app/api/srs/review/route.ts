@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import {
+export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
+
   answersMatch,
   nextSchedule,
   type SrsRating,

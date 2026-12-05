@@ -3,6 +3,9 @@ import { prisma } from "@/lib/prisma";
 import { analyzeWriting } from "@/lib/writing/analyze";
 import { getWritingPrompt } from "@/data/writing-prompts";
 
+export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
+
 export async function GET() {
   const recent = await prisma.writingSession.findMany({
     orderBy: { createdAt: "desc" },

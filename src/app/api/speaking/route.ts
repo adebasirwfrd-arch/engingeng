@@ -4,6 +4,9 @@ import { analyzeFluency } from "@/lib/speaking/analyze";
 import { getSpeakingPrompt } from "@/data/speaking-prompts";
 import { getMeetingConversation } from "@/data/meeting-conversations";
 
+export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
+
 export async function GET() {
   const recent = await prisma.speakingSession.findMany({
     orderBy: { createdAt: "desc" },
