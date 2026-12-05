@@ -1,0 +1,156 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// Daily command-center log (one row per calendar day)
+model DailyLog {
+  id              String   @id @default(cuid())
+  date            String   @unique // YYYY-MM-DD
+  tasksCompleted  Int      @default(0)
+  tasksTotal      Int      @default(0)
+  speakingSeconds Int      @default(0)
+  writingWords    Int      @default(0)
+  streakDay       Int      @default(0)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+/// Unlock / completion state for each of the 90 path days
+model PathProgress {
+  id               String   @id @default(cuid())
+  day              Int      @unique
+  completionPct    Float    @default(0)
+  unlocked         Boolean  @default(false)
+  completedTaskIds String   @default("[]") // JSON string array
+  updatedAt        DateTime @updatedAt
+}
+
+/// SRS vocab or grammar card (Ebbinghaus intervals)
+model Card {
+  id          String   @id @default(cuid())
+  type        String // "vocab" | "grammar"
+  front       String
+  back        String
+  rule        String?
+  example     String?
+  translation String?
+  interval    Int      @default(0) // index into [5m,30m,12h,1d,2d,4d,7d,15d,30d]
+  nextReview  DateTime @default(now())
+  easeFactor  Float    @default(2.5)
+  reviewCount Int      @default(0)
+  lapses      Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([nextReview])
+  @@index([type])
+}
+
+model SpeakingSession {
+  id              String   @id @default(cuid())
+  date            String // YYYY-MM-DD
+  prompt          String
+  transcript      String
+  durationSec     Int
+  wpm             Float
+  fillerCount     Int
+  fluencyScore    Float
+  improvementNote String
+  audioBlobId     String?
+  createdAt       DateTime @default(now())
+
+  @@index([date])
+}
+
+model WritingSession {
+  id             String   @id @default(cuid())
+  date           String // YYYY-MM-DD
+  prompt         String
+  content        String
+  wordCount      Int
+  scoreTask      Float
+  scoreCoherence Float
+  scoreLexis     Float
+  scoreGrammar   Float
+  flaggedIssues  String // JSON array
+  revisionOf     String?
+  createdAt      DateTime @default(now())
+
+  @@index([date])
+}
+
+model TestSession {
+  id            String    @id @default(cuid())
+  mode          String // "TOEFL" | "DET"
+  startedAt     DateTime
+  completedAt   DateTime?
+  sectionScores String // JSON object
+  weakestArea   String?
+  createdAt     DateTime  @default(now())
+}
+
+model AppSettings {
+  id        String   @id @default("default")
+  activeDay Int      @default(1)
+  data      String   @default("{}") // JSON: programStartDate, notificationTime, etc.
+  updatedAt DateTime @updatedAt
+}
+
+/// Canonical EAP session (288 total: 4 semesters x 12 weeks x 6 days)
+model SyllabusSession {
+  id               String  @id
+  sortOrder        Int     @unique
+  semester         Int
+  week             Int
+  day              String // Mon Tue Wed Thu Fri Sat
+  dayIndex         Int // 0-5
+  courseCode       String
+  courseName       String
+  topic            String
+  objectives       String // JSON string[]
+  materials        String // JSON string[]
+  requiredTasks    String // JSON {type,title,href}[]
+  lessonContent    String @default("{}") // JSON LessonContent (lecture before practice)
+  estimatedMinutes Int
+  assessment       String // attendance | assignment | quiz | exam
+  sessionKind      String // class | lab
+
+  progress SessionProgress?
+
+  @@index([semester, week])
+  @@index([courseCode])
+}
+
+model SessionProgress {
+  id          String    @id @default(cuid())
+  sessionId   String    @unique
+  completed   Boolean   @default(false)
+  completedAt DateTime?
+  session     SyllabusSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+}
+
+/// Per-course weighted scores (0-100 each component)
+model CourseGrade {
+  id              String @id @default(cuid())
+  semester        Int
+  courseCode      String
+  attendanceScore Float  @default(0)
+  assignmentScore Float  @default(0)
+  quizScore       Float  @default(0)
+  examScore       Float  @default(0)
+
+  @@unique([semester, courseCode])
+  @@index([semester])
+}
+
+model SemesterRecord {
+  id       String  @id @default(cuid())
+  semester Int     @unique
+  gpa      Float   @default(0)
+  unlocked Boolean @default(false)
+}

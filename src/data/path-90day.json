@@ -1,0 +1,3716 @@
+[
+  {
+    "day": 1,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d1-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: articles",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d1-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d1-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d1-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d1-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d2-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d2-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d2-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d2-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d3-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d3-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d3-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d3-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d4-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: passive voice",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d4-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d4-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d4-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d4-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d5-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d5-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d5-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d5-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d6-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d6-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d6-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d6-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d7-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: reported speech",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d7-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d7-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d7-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d7-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d8-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d8-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d8-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d8-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d9-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d9-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d9-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d9-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d10-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: articles review",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d10-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d10-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d10-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d10-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d11-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d11-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d11-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d11-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d12-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d12-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d12-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d12-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d13-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: subject-verb agreement",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d13-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d13-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d13-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d13-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d14-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d14-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d14-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d14-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d15-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d15-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d15-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d15-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d16-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: relative clauses",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d16-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d16-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d16-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d16-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d17-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d17-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d17-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d17-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d18-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d18-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d18-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d18-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d19-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: comparatives",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d19-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d19-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d19-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d19-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d20-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d20-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d20-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d20-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d21-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d21-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d21-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d21-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d22-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: past simple vs present perfect",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d22-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d22-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d22-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d22-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d23-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d23-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d23-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d23-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d24-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d24-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d24-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d24-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d25-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: modals",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d25-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d25-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d25-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d25-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d26-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d26-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d26-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d26-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d27-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d27-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d27-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d27-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d28-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: gerunds & infinitives",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d28-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d28-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d28-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d28-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d29-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d29-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d29-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d29-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "phase": "Foundation & Grammar Basics",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d30-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d30-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d30-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d30-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "phase": "Production & Fluency",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d31-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: articles",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d31-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d31-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d31-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d31-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d31-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 32,
+    "phase": "Production & Fluency",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d32-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d32-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d32-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d32-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d32-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "phase": "Production & Fluency",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d33-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d33-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d33-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d33-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d33-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "phase": "Production & Fluency",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d34-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: passive voice",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d34-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d34-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d34-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d34-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d34-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "phase": "Production & Fluency",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d35-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d35-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d35-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d35-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d35-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 36,
+    "phase": "Production & Fluency",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d36-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d36-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d36-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d36-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d36-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 37,
+    "phase": "Production & Fluency",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d37-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: reported speech",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d37-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d37-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d37-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d37-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d37-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 38,
+    "phase": "Production & Fluency",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d38-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d38-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d38-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d38-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d38-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "phase": "Production & Fluency",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d39-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d39-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d39-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d39-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d39-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "phase": "Production & Fluency",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d40-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: articles review",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d40-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d40-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d40-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d40-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d40-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 41,
+    "phase": "Production & Fluency",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d41-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d41-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d41-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d41-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d41-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "phase": "Production & Fluency",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d42-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d42-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d42-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d42-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d42-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "phase": "Production & Fluency",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d43-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: subject-verb agreement",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d43-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d43-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d43-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d43-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d43-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 44,
+    "phase": "Production & Fluency",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d44-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d44-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d44-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d44-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d44-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 45,
+    "phase": "Production & Fluency",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d45-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d45-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d45-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d45-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d45-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 46,
+    "phase": "Production & Fluency",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d46-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: relative clauses",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d46-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d46-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d46-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d46-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d46-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 47,
+    "phase": "Production & Fluency",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d47-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d47-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d47-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d47-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d47-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 48,
+    "phase": "Production & Fluency",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d48-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d48-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d48-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d48-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d48-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "phase": "Production & Fluency",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d49-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: comparatives",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d49-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d49-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d49-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d49-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d49-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 50,
+    "phase": "Production & Fluency",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d50-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d50-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d50-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d50-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d50-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 51,
+    "phase": "Production & Fluency",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d51-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d51-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d51-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d51-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d51-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 52,
+    "phase": "Production & Fluency",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d52-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: past simple vs present perfect",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d52-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d52-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d52-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d52-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d52-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "phase": "Production & Fluency",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d53-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d53-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d53-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d53-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d53-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "phase": "Production & Fluency",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d54-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d54-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d54-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d54-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d54-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 55,
+    "phase": "Production & Fluency",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d55-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: modals",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d55-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d55-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d55-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d55-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d55-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 56,
+    "phase": "Production & Fluency",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d56-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d56-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d56-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d56-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d56-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 57,
+    "phase": "Production & Fluency",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d57-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d57-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d57-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d57-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d57-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "phase": "Production & Fluency",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d58-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: gerunds & infinitives",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d58-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d58-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d58-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d58-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d58-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 59,
+    "phase": "Production & Fluency",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d59-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d59-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d59-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d59-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d59-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 60,
+    "phase": "Production & Fluency",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d60-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d60-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d60-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d60-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d60-shadow",
+        "type": "speaking_prompt",
+        "title": "Extra shadowing round",
+        "estimatedMinutes": 5
+      }
+    ]
+  },
+  {
+    "day": 61,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d61-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: articles",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d61-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d61-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d61-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d61-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 62,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d62-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d62-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d62-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d62-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 63,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d63-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d63-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d63-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      },
+      {
+        "id": "d63-mock",
+        "type": "mock_test",
+        "title": "Mini mock section",
+        "estimatedMinutes": 20
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d63-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 64,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d64-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: passive voice",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d64-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d64-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d64-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d64-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 65,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d65-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d65-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d65-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d65-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 66,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d66-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d66-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d66-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d66-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 67,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d67-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: reported speech",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d67-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d67-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d67-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d67-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 68,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d68-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d68-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d68-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d68-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 69,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d69-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d69-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d69-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d69-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 70,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d70-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: articles review",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d70-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d70-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d70-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      },
+      {
+        "id": "d70-mock",
+        "type": "mock_test",
+        "title": "Mini mock section",
+        "estimatedMinutes": 20
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d70-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 71,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d71-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d71-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d71-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d71-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 72,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d72-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d72-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d72-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d72-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 73,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d73-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: subject-verb agreement",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d73-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d73-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d73-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d73-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 74,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d74-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d74-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d74-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d74-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 75,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d75-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d75-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d75-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d75-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 76,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d76-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: relative clauses",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d76-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d76-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d76-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d76-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 77,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d77-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d77-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d77-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      },
+      {
+        "id": "d77-mock",
+        "type": "mock_test",
+        "title": "Mini mock section",
+        "estimatedMinutes": 20
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d77-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 78,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d78-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d78-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d78-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d78-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 79,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d79-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: comparatives",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d79-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d79-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d79-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d79-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 80,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d80-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d80-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d80-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d80-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 81,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "articles",
+      "present tenses",
+      "academic vocab"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d81-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d81-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d81-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d81-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 82,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "past simple vs present perfect",
+      "prepositions",
+      "email tone"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d82-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: past simple vs present perfect",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d82-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d82-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d82-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d82-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 83,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "subject-verb agreement",
+      "conditionals intro",
+      "opinion speaking"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d83-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d83-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d83-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d83-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 84,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "passive voice",
+      "connectors",
+      "paragraph structure"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d84-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d84-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d84-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      },
+      {
+        "id": "d84-mock",
+        "type": "mock_test",
+        "title": "Mini mock section",
+        "estimatedMinutes": 20
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d84-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 85,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "modals",
+      "countable nouns",
+      "summarizing aloud"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d85-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: modals",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d85-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d85-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d85-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d85-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 86,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "relative clauses",
+      "collocations",
+      "timed writing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d86-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d86-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d86-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d86-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 87,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "reported speech",
+      "word forms",
+      "shadowing"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d87-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d87-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d87-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d87-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 88,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "gerunds & infinitives",
+      "academic verbs",
+      "problem-solution talk"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d88-grammar",
+        "type": "grammar_lesson",
+        "title": "Grammar focus: gerunds & infinitives",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d88-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d88-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d88-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d88-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 89,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "comparatives",
+      "discourse markers",
+      "listening gist"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d89-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d89-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d89-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d89-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  },
+  {
+    "day": 90,
+    "phase": "Test Simulation & Polish",
+    "focus": [
+      "articles review",
+      "error correction",
+      "rewrite practice"
+    ],
+    "requiredTasks": [
+      {
+        "id": "d90-srs",
+        "type": "vocab_srs",
+        "title": "Review due SRS cards",
+        "estimatedMinutes": 10
+      },
+      {
+        "id": "d90-speak",
+        "type": "speaking_prompt",
+        "title": "Record one speaking response",
+        "estimatedMinutes": 8
+      },
+      {
+        "id": "d90-write",
+        "type": "writing_prompt",
+        "title": "Write one paragraph response",
+        "estimatedMinutes": 12
+      }
+    ],
+    "optionalTasks": [
+      {
+        "id": "d90-listen",
+        "type": "listening_drill",
+        "title": "Listening drill (TTS)",
+        "estimatedMinutes": 8
+      }
+    ]
+  }
+]

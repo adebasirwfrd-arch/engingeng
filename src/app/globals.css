@@ -2,26 +2,114 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    /* Gojek-inspired light theme (Asphalt green #00AA13) */
+    --background: 0 0% 96%;
+    --foreground: 0 2% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 2% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 2% 11%;
+    --primary: 127 100% 33%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 128 55% 95%;
+    --secondary-foreground: 126 100% 27%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 0 0% 42%;
+    --accent: 128 55% 95%;
+    --accent-foreground: 126 100% 27%;
+    --destructive: 350 78% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 91%;
+    --input: 0 0% 91%;
+    --ring: 127 100% 33%;
+    --radius: 1rem;
+    --success: 127 100% 33%;
+    --warning: 16 88% 54%;
+    --info: 221 70% 48%;
+    --elevated: 0 0% 100%;
+    --sidebar: 0 0% 100%;
+    --sidebar-foreground: 0 2% 11%;
+    --sidebar-border: 0 0% 92%;
+    --soft-green: 128 55% 95%;
+    --chart-1: 127 100% 33%;
+    --chart-2: 16 88% 54%;
+    --chart-3: 221 70% 48%;
+    --chart-4: 0 0% 42%;
+    --chart-5: 0 2% 11%;
   }
-}
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(ellipse 90% 60% at 50% -30%, hsl(127 80% 70% / 0.22), transparent 55%),
+      linear-gradient(180deg, hsl(0 0% 98%) 0%, hsl(0 0% 96%) 100%);
+    background-attachment: fixed;
+    min-height: 100dvh;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  button:not(:disabled),
+  a[href],
+  [role="button"]:not([aria-disabled="true"]),
+  summary {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+
+  ::selection {
+    background: hsl(127 100% 33% / 0.22);
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .surface {
+    @apply rounded-2xl border border-border bg-card shadow-sm;
+  }
+
+  .gojek-card {
+    @apply rounded-2xl border border-border bg-card shadow-[0_2px_12px_rgba(0,0,0,0.04)];
+  }
+
+  .soft-green {
+    background-color: hsl(var(--soft-green));
+  }
+
+  .rail-active {
+    box-shadow: inset 3px 0 0 hsl(var(--primary));
+  }
+
+  .safe-bottom {
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ExamCoach (engingeng)
 
-## Getting Started
+Cambridge-informed EAP study app: syllabus (288 sessions), SRS vocab, timed speaking, long MNC meeting conversations, and C1 workplace writing. Local-first UI, production DB on **PostgreSQL** (Vercel-ready).
 
-First, run the development server:
+## Stack
+
+Next.js 14 · TypeScript · Tailwind · Prisma 5 · PostgreSQL · Capacitor (Android APK)
+
+## Quick start (local)
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# Postgres required (Homebrew example)
+# brew services start postgresql@16
+# createdb examcoach
+
+cp .env.example .env
+# edit DATABASE_URL if needed
+
+pnpm install
+pnpm db:push
+pnpm db:seed
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Vercel (manual deploy)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Create a free Postgres DB ([Neon](https://neon.tech), Vercel Postgres, or Supabase).
+2. In Vercel project → **Settings → Environment Variables**:
+   - `DATABASE_URL` = your Postgres URL (`?sslmode=require` for Neon/Supabase)
+   - `NEXT_PUBLIC_APP_URL` = `https://YOUR-PROJECT.vercel.app`
+3. Import this GitHub repo / deploy. Build uses `prisma generate && next build` (`vercel.json`).
+4. **One-time seed** against production (from your machine):
 
-## Learn More
+```bash
+DATABASE_URL="postgresql://...sslmode=require" pnpm db:push
+DATABASE_URL="postgresql://...sslmode=require" pnpm db:seed
+```
 
-To learn more about Next.js, take a look at the following resources:
+5. Open the Vercel URL. On Android Chrome: **Add to Home Screen** (PWA) or install the APK below.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+SQLite is **not** used in production — Vercel’s filesystem is ephemeral.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Android APK
 
-## Deploy on Vercel
+Capacitor wraps the **deployed HTTPS URL** (not localhost).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+# after Vercel is live — set the real URL
+export CAPACITOR_SERVER_URL="https://YOUR-PROJECT.vercel.app"
+pnpm apk:sync
+pnpm apk:debug
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Debug APK output:
+
+`android/app/build/outputs/apk/debug/app-debug.apk`
+
+Also copied to `releases/ExamCoach-debug.apk` when using `pnpm apk:debug`.
+
+Install on phone: enable **Install unknown apps**, transfer the APK, open it.
+
+Rebuild the APK whenever `CAPACITOR_SERVER_URL` changes.
+
+## Scripts
+
+| Command | Purpose |
+| --- | --- |
+| `pnpm dev` | Dev server |
+| `pnpm build` | Production build |
+| `pnpm start` | Run production server |
+| `pnpm db:push` | Sync Prisma schema |
+| `pnpm db:seed` | Seed syllabus + SRS |
+| `pnpm apk:sync` | Capacitor sync Android |
+| `pnpm apk:debug` | Assemble debug APK |
+
+## Study guide
+
+- PDF: [`docs/ExamCoach-Panduan-Kuliah.pdf`](docs/ExamCoach-Panduan-Kuliah.pdf)
+- Sources / licenses: [`SOURCES.md`](SOURCES.md)
+
+## Language policy
+
+UI and learning content are English. Indonesian appears only on vocab card backs.

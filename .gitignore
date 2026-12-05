@@ -26,7 +26,14 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
 .env*.local
+
+# sqlite (legacy local)
+prisma/*.db
+prisma/*.db-journal
+*.db
+*.db-journal
 
 # vercel
 .vercel
@@ -34,3 +41,17 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# android / capacitor build junk
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/local.properties
+*.apk
+*.aab
+!releases/*.apk
+
+# misc
+.idea/
+.vscode/

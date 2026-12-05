@@ -1,0 +1,126 @@
+{
+  "program": {
+    "code": "EAP-CW",
+    "name": "English for Academic Purposes: Cambridge-Informed Writing & Speaking Path",
+    "description": "Four-semester EAP path from CEFR B1 to C1, weighted toward academic writing and spoken production. Informed by public Cambridge Academic English / ADTIS skill maps. Original ExamCoach content."
+  },
+  "semesters": [
+    {
+      "number": 1,
+      "title": "Foundation",
+      "cefr": "B1 → B2",
+      "focus": "Accurate cores for production: grammar that serves writing/speaking, AWL starters, short spoken turns, sentence-to-paragraph writing",
+      "courses": [
+        {
+          "code": "ENG101",
+          "name": "Grammar for Academic Production",
+          "skillBias": "grammar"
+        },
+        {
+          "code": "ENG102",
+          "name": "Core Academic Vocabulary",
+          "skillBias": "vocab"
+        },
+        {
+          "code": "ENG103",
+          "name": "Spoken Interaction Foundations",
+          "skillBias": "speaking"
+        },
+        {
+          "code": "ENG104",
+          "name": "Sentences to Paragraphs",
+          "skillBias": "writing"
+        }
+      ],
+      "sessionCount": 72
+    },
+    {
+      "number": 2,
+      "title": "Production",
+      "cefr": "B2",
+      "focus": "Cambridge Academic English B2 skills: seminar talk, process presentations, drafting arguments, paraphrasing, academic style grammar",
+      "courses": [
+        {
+          "code": "ENG201",
+          "name": "Grammar for Academic Style",
+          "skillBias": "grammar"
+        },
+        {
+          "code": "ENG202",
+          "name": "Seminar Speaking & Presentations",
+          "skillBias": "speaking"
+        },
+        {
+          "code": "ENG203",
+          "name": "Paragraphs, Reports & Paraphrase",
+          "skillBias": "writing"
+        },
+        {
+          "code": "ENG204",
+          "name": "Intelligibility & Fluency Lab",
+          "skillBias": "speaking"
+        }
+      ],
+      "sessionCount": 72
+    },
+    {
+      "number": 3,
+      "title": "Academic",
+      "cefr": "B2 → C1",
+      "focus": "ADTIS-style academic skills: essay architecture, lecture notes to output, presentations with Q&A, seminar strategies",
+      "courses": [
+        {
+          "code": "ENG301",
+          "name": "Essay Writing & Argument",
+          "skillBias": "writing"
+        },
+        {
+          "code": "ENG302",
+          "name": "Lecture to Speaking/Writing",
+          "skillBias": "listening"
+        },
+        {
+          "code": "ENG303",
+          "name": "Presentation Skills",
+          "skillBias": "speaking"
+        },
+        {
+          "code": "ENG304",
+          "name": "Seminar, Debate & Test Speaking",
+          "skillBias": "speaking"
+        }
+      ],
+      "sessionCount": 72
+    },
+    {
+      "number": 4,
+      "title": "Mastery",
+      "cefr": "C1",
+      "focus": "Research authoring, full integrated sims, debate leadership, capstone writing+speaking portfolio (Cambridge in-sessional productive focus)",
+      "courses": [
+        {
+          "code": "ENG401",
+          "name": "Research Writing",
+          "skillBias": "writing"
+        },
+        {
+          "code": "ENG402",
+          "name": "Integrated Skills Simulation",
+          "skillBias": "integrated"
+        },
+        {
+          "code": "ENG403",
+          "name": "Debate & Critical Speaking",
+          "skillBias": "speaking"
+        },
+        {
+          "code": "ENG404",
+          "name": "Capstone Portfolio",
+          "skillBias": "integrated"
+        }
+      ],
+      "sessionCount": 72
+    }
+  ],
+  "totalSessions": 288
+}
