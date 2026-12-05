@@ -5,11 +5,12 @@
 ## Install on phone
 
 1. Deploy the web app to Vercel and note the HTTPS URL.
-2. If the URL is not `https://engingeng.vercel.app`, rebuild:
+2. Current production URL baked into the APK: `https://engingeng-edh5.vercel.app`.
+   If that changes, rebuild:
 
 ```bash
 export JAVA_HOME="$(brew --prefix openjdk@21)/libexec/openjdk.jdk/Contents/Home"
-export CAPACITOR_SERVER_URL="https://YOUR-PROJECT.vercel.app"
+export CAPACITOR_SERVER_URL="https://engingeng-edh5.vercel.app"
 pnpm apk:build
 ```
 

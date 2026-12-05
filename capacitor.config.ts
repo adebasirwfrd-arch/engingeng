@@ -7,15 +7,19 @@ import type { CapacitorConfig } from "@capacitor/cli";
 const serverUrl =
   process.env.CAPACITOR_SERVER_URL ||
   process.env.NEXT_PUBLIC_APP_URL ||
-  "https://engingeng.vercel.app";
+  "https://engingeng-edh5.vercel.app";
 
 const config: CapacitorConfig = {
   appId: "com.examcoach.app",
   appName: "ExamCoach",
   webDir: "capacitor-www",
   server: {
-    url: serverUrl,
+    url: `${serverUrl.replace(/\/$/, "")}/dashboard`,
     cleartext: false,
+    allowNavigation: [
+      "engingeng-edh5.vercel.app",
+      "*.vercel.app",
+    ],
   },
   android: {
     allowMixedContent: false,
