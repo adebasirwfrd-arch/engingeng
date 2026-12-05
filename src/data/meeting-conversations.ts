@@ -1,5 +1,5 @@
 import { HSE_MEETING_CONVERSATIONS } from "./hse-meeting-conversations";
-import type { MeetingConversation, MeetingTurn } from "./meeting-types";
+import type { MeetingConversation } from "./meeting-types";
 
 export type { MeetingConversation, MeetingTurn } from "./meeting-types";
 
